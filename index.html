@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.Ed પ્રવેશ પોર્ટલ 2026-27</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root { --primary: #1e3a8a; --secondary: #f97316; --bg: #f8fafc; }
+        body { font-family: 'Noto Sans Gujarati', sans-serif; background: var(--bg); margin: 0; padding: 0; color: #333; }
+
+        /* ૧. હેડર અને બેકગ્રાઉન્ડ કોલેજ ફોટો */
+        .header { 
+            background: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)), 
+                        url('https://drive.google.com/uc?export=view&id=11Goiu3jkM9zXoWc2KZhEc1AtZ8tGhzkh') no-repeat center center;
+            background-size: cover;
+            color: white; text-align: center; padding: 40px 15px; border-bottom: 6px solid var(--secondary); 
+        }
+        .logo { width: 100px; height: auto; margin-bottom: 10px; filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.3)); }
+
+        /* ૨. બ્લિંકિંગ એડમિશન બોક્સ */
+        .blink-box {
+            display: inline-block; margin-top: 15px; padding: 10px 25px; border: 3px solid #fff;
+            border-radius: 50px; font-weight: bold; font-size: 1.2rem; animation: border-blink 1s infinite;
+        }
+        @keyframes border-blink {
+            0% { border-color: #fff; background: transparent; }
+            50% { border-color: var(--secondary); background: rgba(249, 115, 22, 0.2); }
+            100% { border-color: #fff; background: transparent; }
+        }
+
+        .container { max-width: 700px; margin: 20px auto; padding: 0 15px; padding-bottom: 80px; }
+        .box { background: white; border-radius: 12px; padding: 20px; margin-bottom: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+        .box-title { color: var(--primary); font-weight: bold; font-size: 1.2rem; margin-bottom: 15px; border-bottom: 2px solid #eee; padding-bottom: 5px; }
+
+        /* ૩. વિષય ગ્રીડ લેઆઉટ */
+        .subject-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px; }
+        .sub-tag { background: #eef2ff; color: var(--primary); padding: 8px; text-align: center; border-radius: 5px; font-weight: bold; border: 1px solid #c3dafe; }
+
+        /* ૪. વિશેષતા લિસ્ટ */
+        .spec-list { list-style: none; padding: 0; }
+        .spec-list li { margin-bottom: 10px; display: flex; align-items: center; }
+        .spec-list i { color: var(--secondary); margin-right: 12px; font-size: 1.1rem; }
+
+        /* ૫. ફ્લોટિંગ WhatsApp આઇકોન */
+        .whatsapp-float {
+            position: fixed; width: 60px; height: 60px; bottom: 40px; right: 20px;
+            background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center;
+            font-size: 30px; box-shadow: 2px 2px 3px #999; z-index: 100; line-height: 60px; transition: 0.3s;
+        }
+
+        .action-btn { display: block; width: 100%; padding: 15px; margin-bottom: 12px; text-align: center; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 1.1rem; transition: 0.3s; }
+        .btn-form { background: var(--primary); color: white; border: none; cursor: pointer; }
+        .btn-wa { background: #25d366; color: white; }
+        .btn-loc { background: #ea4335; color: white; }
+        .btn-photo { background: #4285f4; color: white; }
+        .gcas-link { display: inline-block; margin-top: 10px; padding: 12px 20px; background: #e0f2fe; color: #0369a1; border-radius: 8px; text-decoration: none; font-weight: bold; border: 1px solid #bae6fd; transition: 0.3s; }
+        .gcas-link:hover { background: #bae6fd; }
+        
+        #registrationForm { display: none; background: #fff; padding: 20px; border: 2px solid var(--primary); border-radius: 10px; margin-top: 10px; }
+        input, select { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        #msg { display: none; color: #155724; background-color: #d4edda; border: 1px solid #c3e6cb; padding: 10px; border-radius: 5px; margin-top: 10px; text-align: center; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<a href="https://wa.me/918347366636" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<div class="header">
+    <img src="https://drive.google.com/uc?export=view&id=1FjY_JgG7qFZA8wjvzLNz8maSbANk_l35" alt="Logo" class="logo">
+    <h1 style="margin:0;">શ્રીમતી એમ. એમ. શાહ કોલેજ ઓફ એજ્યુકેશન</h1>
+    <h2 style="margin:5px 0; font-size:1.1rem; opacity: 0.9;">સુરેન્દ્રનગર (વિકાસ વિદ્યાલય સંચાલિત)</h2>
+    <div class="blink-box">✨ B.Ed Admission 2026-27 ✨</div>
+</div>
+
+<div class="container">
+    <div class="box">
+        <div class="box-title"><i class="fas fa-edit"></i> પ્રવેશ પ્રક્રિયા</div>
+        <p>• પ્રવેશ માટે GCAS પોર્ટલ પર ઓનલાઈન ફોર્મ ભરવું ફરજિયાત છે.</p>
+        <a href="https://gcasstudent.gujgov.edu.in/Applicants/QuickRegistration.aspx" target="_blank" class="gcas-link">
+            <i class="fas fa-external-link-alt"></i> GCAS માં રજિસ્ટ્રેશન અને ફોર્મ ભરવા અહીં ક્લિક કરો
+        </a>
+        <p style="margin-top:15px;">• પ્રવેશ ફક્ત મેરિટના આધારે જ ફાળવવામાં આવશે.</p>
+    </div>
+
+    <div class="box">
+        <div class="box-title"><i class="fas fa-book"></i> ઉપલબ્ધ વિષય પદ્ધતિ</div>
+        <div class="subject-grid">
+            <div class="sub-tag">ગુજરાતી</div><div class="sub-tag">હિન્દી</div><div class="sub-tag">અંગ્રેજી</div>
+            <div class="sub-tag">સંસ્કૃત</div><div class="sub-tag">ગણિત</div><div class="sub-tag">વિજ્ઞાન</div>
+            <div class="sub-tag">એકાઉન્ટન્સી</div>
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="box-title"><i class="fas fa-star"></i> કોલેજની વિશેષતાઓ</div>
+        <ul class="spec-list">
+            <li><i class="fas fa-users-cog"></i> અનુભવી ફેકલ્ટી</li>
+            <li><i class="fas fa-award"></i> ગુણવત્તાયુક્ત તાલીમ</li>
+            <li><i class="fas fa-laptop"></i> ટેકનોલોજી આધારિત શિક્ષણ</li>
+            <li><i class="fas fa-graduation-cap"></i> TET/TAT નું માર્ગદર્શન</li>
+            <li><i class="fas fa-chart-line"></i> શ્રેષ્ઠ પરિણામ</li>
+            <li><i class="fas fa-map-marked-alt"></i> શહેરની મધ્યે કેમ્પસ</li>
+            <li><i class="fas fa-briefcase"></i> ઇન કેમ્પસ જોબ પ્લેસમેન્ટ</li>
+        </ul>
+    </div>
+
+    <a href="https://photos.app.goo.gl/gNoYi15fnfVhD2tQ8" target="_blank" class="action-btn btn-photo">
+        <i class="fas fa-images"></i> કોલેજની પ્રવૃત્તિઓ (Photos)
+    </a>
+
+    <button class="action-btn btn-form" onclick="toggle('registrationForm')">
+        <i class="fas fa-user-plus"></i> કોલેજને તમારી વિગતો મોકલો
+    </button>
+    <div id="registrationForm">
+        <p style="font-size: 0.95rem; color: #d97706; font-weight: bold; margin-bottom:15px; text-align: center; background: #fffbeb; padding: 8px; border-radius: 5px; border: 1px dashed #f59e0b;">
+            ⚠️ આ માત્ર માહિતી માટે છે, પ્રવેશ GCAS ના મેરીટ આધારે જ મળશે.
+        </p>
+        <form id="google-sheet-form">
+            <input type="text" name="Name" placeholder="તમારું પૂરું નામ" required>
+            <input type="tel" name="Mobile" placeholder="મોબાઇલ નંબર" required>
+            <input type="text" name="DegreeName" placeholder="સ્નાતક ડિગ્રીનું નામ" required>
+            <input type="text" name="Percentage" placeholder="સ્નાતકમાં ટકા" required>
+            <input type="text" name="University" placeholder="સ્નાતક યુનિવર્સિટીનું નામ" required>
+            <select name="Subject" required>
+                <option value="">વિષય પસંદ કરો</option>
+                <option value="Gujarati">ગુજરાતી</option><option value="Hindi">હિન્દી</option>
+                <option value="English">અંગ્રેજી</option><option value="Sanskrit">સંસ્કૃત</option>
+                <option value="Maths">ગણિત</option><option value="Science">વિજ્ઞાન</option>
+                <option value="Accountancy">એકાઉન્ટન્સી</option>
+            </select>
+            <button type="submit" id="submitBtn" class="action-btn btn-form" style="background: #f97316;">વિગત મોકલો</button>
+        </form>
+        <div id="msg">✅ તમારી વિગતો સફળતાપૂર્વક મોકલવામાં આવી છે!</div>
+    </div>
+
+    <a href="https://chat.whatsapp.com/GPSuBsZhZmB0vgOuHtP93E" class="action-btn btn-wa">
+        <i class="fab fa-whatsapp"></i> WhatsApp ગ્રુપમાં જોડાઓ
+    </a>
+
+    <a href="https://maps.google.com/?q=Srimati+M.M.+Shah+College+of+Education+Surendranagar" class="action-btn btn-loc">
+        <i class="fas fa-map-marker-alt"></i> કોલેજ લોકેશન
+    </a>
+
+    <div class="box" style="border: 2px solid var(--primary); background:#eef2ff; margin-top:20px;">
+        <div style="font-weight:bold; color:var(--primary);"><i class="fas fa-phone-alt"></i> સંપર્ક</div>
+        <p>📱 8347366636, 7984233874 | 📧 mmscewadhwan@gmail.com</p>
+    </div>
+</div>
+
+<script>
+    function toggle(id) {
+        var x = document.getElementById(id);
+        x.style.display = (x.style.display === "block") ? "none" : "block";
+    }
+
+    // તમારો સત્તાવાર Apps Script વેબ એપ URL
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbyRUPJjNtCgQPPflWVXo2B4Pv5Xk6ungVBCx79RjSmhzFTPyy9SZLcSOD7D84DvyJdQ3g/exec';
+    const form = document.getElementById('google-sheet-form');
+    const msg = document.getElementById('msg');
+    const btn = document.getElementById('submitBtn');
+
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+        btn.disabled = true; btn.innerHTML = "મોકલાઈ રહ્યું છે...";
+        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.style.display = "block"; form.reset(); btn.disabled = false; btn.innerHTML = "વિગત મોકલો";
+                setTimeout(() => { msg.style.display = "none"; }, 5000);
+            })
+            .catch(error => { alert("ભૂલ આવી છે!"); btn.disabled = false; btn.innerHTML = "વિગત મોકલો"; });
+    });
+</script>
+
+</body>
+</html>
